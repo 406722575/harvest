@@ -7,8 +7,6 @@ http://119.100.208.46:11223/rtp/239.69.1.123:10376
 http://119.100.208.46:11223/rtp/239.69.1.124:10382
 #EXTINF:-1 tvg-id="cctv8" tvg-name="CCTV-8" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="📺央视频道",CCTV-8
 http://119.100.208.46:11223/rtp/239.69.1.125:10388
-#EXTINF:-1 tvg-id="cctv12" tvg-name="CCTV-12" tvg-logo="https://live.fanmingming.com/tv/CCTV12.png" group-title="📺央视频道",CCTV-12
-http://60.4.28.14:8077/rtp/239.253.92.197:6062
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-logo="https://live.fanmingming.com/tv/%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90.png" group-title="📺央视频道",风云音乐
 http://119.100.208.46:11223/rtp/239.69.1.90:10180
 #EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-logo="https://live.fanmingming.com/tv/%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="📺央视频道",怀旧剧场
